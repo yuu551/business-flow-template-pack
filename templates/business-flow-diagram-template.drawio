@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2024-01-01T00:00:00.000Z" agent="DrawIO" version="21.0.0">
+  <diagram name="業務フロー図テンプレート" id="template-001">
+    <mxGraphModel dx="1426" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- スイムレーンコンテナ -->
+        <mxCell id="swimlane-container" value="" style="swimlane;childLayout=stackLayout;horizontal=1;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;swimlaneFillColor=#ffffff;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="1060" height="600" as="geometry"/>
+        </mxCell>
+        
+        <!-- スイムレーン1: 申請者 -->
+        <mxCell id="swimlane-1" value="申請者" style="swimlane;horizontal=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1" vertex="1" parent="swimlane-container">
+          <mxGeometry y="0" width="1060" height="150" as="geometry">
+            <mxRectangle y="0" width="40" height="150" as="alternateBounds"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- スイムレーン2: 承認者 -->
+        <mxCell id="swimlane-2" value="承認者" style="swimlane;horizontal=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;fontStyle=1" vertex="1" parent="swimlane-container">
+          <mxGeometry y="150" width="1060" height="150" as="geometry">
+            <mxRectangle y="150" width="40" height="150" as="alternateBounds"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- スイムレーン3: システム -->
+        <mxCell id="swimlane-3" value="システム" style="swimlane;horizontal=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1" vertex="1" parent="swimlane-container">
+          <mxGeometry y="300" width="1060" height="150" as="geometry">
+            <mxRectangle y="300" width="40" height="150" as="alternateBounds"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- スイムレーン4: 管理部門 -->
+        <mxCell id="swimlane-4" value="管理部門" style="swimlane;horizontal=0;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1" vertex="1" parent="swimlane-container">
+          <mxGeometry y="450" width="1060" height="150" as="geometry">
+            <mxRectangle y="450" width="40" height="150" as="alternateBounds"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- 開始 -->
+        <mxCell id="start" value="開始" style="ellipse;whiteSpace=wrap;html=1;fillColor=#60a917;strokeColor=#2D7600;fontColor=#ffffff;fontSize=12;fontStyle=1" vertex="1" parent="swimlane-1">
+          <mxGeometry x="80" y="45" width="80" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- プロセステンプレート（角丸四角） -->
+        <mxCell id="process-template" value="P-001&#xa;プロセス名" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;fontColor=#ffffff;fontSize=12;" vertex="1" parent="swimlane-1">
+          <mxGeometry x="200" y="35" width="120" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- 判断テンプレート（ひし形） -->
+        <mxCell id="decision-template" value="判断&#xa;ポイント" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fa6800;strokeColor=#C73500;fontColor=#ffffff;fontSize=12;" vertex="1" parent="swimlane-2">
+          <mxGeometry x="350" y="35" width="100" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- システムテンプレート（四角） -->
+        <mxCell id="system-template" value="S-001&#xa;システム処理" style="whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontSize=12;" vertex="1" parent="swimlane-3">
+          <mxGeometry x="500" y="35" width="120" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- ファイル・データテンプレート（付箋） -->
+        <mxCell id="file-template" value="F-001&#xa;ファイル名" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="680" y="120" width="80" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- 終了 -->
+        <mxCell id="end" value="終了" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;fontSize=12;fontStyle=1" vertex="1" parent="swimlane-4">
+          <mxGeometry x="900" y="45" width="80" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- フロー線テンプレート（実線） -->
+        <mxCell id="flow-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="start" target="process-template">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- システム連携線テンプレート（破線） -->
+        <mxCell id="system-flow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;dashPattern=5 5;" edge="1" parent="1" source="process-template" target="system-template">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- 凡例 -->
+        <mxCell id="legend-container" value="凡例" style="swimlane;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="680" width="300" height="120" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-1" value="楕円: 開始・終了" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="10" y="30" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-2" value="角丸四角: 活動・プロセス" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="10" y="50" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-3" value="ひし形: 判断" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="10" y="70" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-4" value="付箋: ファイル・データ" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="150" y="30" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-5" value="四角: システム" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="150" y="50" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend-6" value="破線: システム連携" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="legend-container">
+          <mxGeometry x="150" y="70" width="130" height="20" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

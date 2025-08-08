@@ -1,0 +1,29 @@
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+~*
+
+# Output files that may contain business data
+*_output/
+*_result/
+*_quality-check.md
+*_business-detail.md
+*_flow-diagram.drawio
+
+# Exclude specific business documents
+!templates/*
+!.claude/commands/*
